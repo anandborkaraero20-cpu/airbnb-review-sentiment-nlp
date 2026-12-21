@@ -87,4 +87,4 @@ To run from section 6 onward, only `labelled_reviews.csv` is needed. To re-run s
 
 ## Author
 
-Anand Surendra Borkar, [GitHub](https://github.com/anandborkaraero20-cpu), [LinkedIn](https://www.linkedin.com/in/anand-borkar-19567472)
+Anand Surendra Borkar, [GitHub](https://github.com/anandborkaraero20-cpu), [LinkedIn](https://www.linkedin.com/in/anand-surendra-borkar-19567472)
